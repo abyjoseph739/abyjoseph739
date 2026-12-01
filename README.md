@@ -1,10 +1,9 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aby%20Joseph&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=DevOps%20%7C%20Cloud%20%7C%20Linux%20%7C%20Python&descAlignY=62&descSize=16" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=DevOps+%26+Cloud+Enthusiast;Linux+%7C+Automation+%7C+Infrastructure;Python+%26+Django+Developer;Building+%26+Learning+Cloud+Technologies">
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=DevOps+%26+Cloud+Enthusiast;Linux+%7C+Automation+%7C+Infrastructure;Python+%26+Django+Developer;Building+%26+Learning+Cloud+Technologies" alt="Typing SVG" />
-</a>
 
 <p>
 <a href="https://github.com/abyjoseph739">
@@ -49,23 +48,26 @@ class AbyJoseph:
 - 🛠️ Building applications and infrastructure projects
 - 🚀 Learning by building, breaking and fixing things
 
-
+---
 
 ## 🛠️ Tech Stack
 
 ### Languages
+
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
 
 ### Frameworks
+
 <p>
 <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/Django%20REST%20Framework-A03A2A?style=flat-square&logo=django&logoColor=white"/>
 </p>
 
 ### Cloud & DevOps
+
 <p>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
 <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
@@ -84,12 +86,14 @@ class AbyJoseph:
 </p>
 
 ### Databases
+
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS%20RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white"/>
 </p>
 
 ### Tools
+
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
