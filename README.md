@@ -16,26 +16,16 @@
 
 ---
 
-## 👨‍💻 About Me
 
-<img align="right" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding animation"/>
+## 👨‍💻 About Me
 
 ```python
 class Developer:
     name = "Aby Joseph"
     location = "Idukki, Kerala, India"
     degree = "Master of Computer Applications"
-
-    stack = [
-        "Python", "Django", "Linux",
-        "AWS", "Docker", "Ansible"
-    ]
-
-    currently_learning = [
-        "DevOps", "Cloud Infrastructure",
-        "Automation", "Linux Administration"
-    ]
-
+    stack = ["Python", "Django", "Linux", "AWS", "Docker", "Ansible"]
+    currently_learning = ["DevOps", "Cloud", "Automation", "Linux Administration"]
     fun_fact = "I love automating things and exploring Linux!"
     motto = "Automate everything. Learn continuously."
 ```
@@ -46,7 +36,6 @@ class Developer:
 - 🛠️ Building projects using Python, Django, AWS and Docker
 - 🚀 Exploring deployment, CI/CD and infrastructure management
 
-<br clear="right"/>
 
 ---
 
