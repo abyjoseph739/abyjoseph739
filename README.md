@@ -16,28 +16,40 @@
 
 ---
 
-
 ## 👨‍💻 About Me
 
+<div align="center">
+
 ```python
-class Developer:
-    name = "Aby Joseph"
-    location = "Idukki, Kerala, India"
-    degree = "Master of Computer Applications"
-    stack = ["Python", "Django", "Linux", "AWS", "Docker", "Ansible"]
-    currently_learning = ["DevOps", "Cloud", "Automation", "Linux Administration"]
-    fun_fact = "I love automating things and exploring Linux!"
-    motto = "Automate everything. Learn continuously."
+class AbyJoseph:
+
+    role = "DevOps & Cloud Enthusiast"
+    education = "MCA @ Marian College Kuttikkanam"
+
+    technologies = {
+        "Languages": ["Python", "SQL"],
+        "Backend": ["Django", "DRF"],
+        "Cloud": ["AWS"],
+        "DevOps": ["Linux", "Docker", "Ansible", "CI/CD"]
+    }
+
+    currently_learning = [
+        "Cloud Infrastructure",
+        "DevOps Automation",
+        "Linux Administration"
+    ]
+
+    motto = "Automate. Deploy. Learn. Repeat."
 ```
 
-- 🎓 MCA student at Marian College Kuttikkanam (Autonomous)
-- ☁️ Interested in Cloud Computing, DevOps and Infrastructure Automation
-- 🐧 Passionate about Linux systems and automation
-- 🛠️ Building projects using Python, Django, AWS and Docker
-- 🚀 Exploring deployment, CI/CD and infrastructure management
+</div>
+
+- ☁️ Exploring cloud infrastructure and DevOps practices
+- 🐧 Linux enthusiast with a passion for automation
+- 🛠️ Building applications and infrastructure projects
+- 🚀 Learning by building, breaking and fixing things
 
 
----
 
 ## 🛠️ Tech Stack
 
