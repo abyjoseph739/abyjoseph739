@@ -202,10 +202,10 @@ class AbyJoseph:
 
 <div align="center">
 
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| Master of Computer Applications (MCA) | Marian College Kuttikkanam (Autonomous) | 2025–2027 | Pursuing |
-| Bachelor of Commerce (Computer Applications) | MES College Nedumkandam | 2021–2024 | CGPA: 6.16 |
+| Degree | Institution
+|---|---|
+| Master of Computer Applications (MCA) | Marian College Kuttikkanam (Autonomous) |
+| Bachelor of Commerce (Computer Applications) | MES College Nedumkandam |
 
 </div>
 
