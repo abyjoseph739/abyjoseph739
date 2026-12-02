@@ -77,31 +77,4 @@ View project →
 <img src="https://img.shields.io/badge/Linux-0f2027?style=flat-square"/> <img src="https://img.shields.io/badge/AWS-0f2027?style=flat-square"/> <img src="https://img.shields.io/badge/Docker-0f2027?style=flat-square"/> <img src="https://img.shields.io/badge/Git-0f2027?style=flat-square"/> <img src="https://img.shields.io/badge/Python-0f2027?style=flat-square"/>
 
 </td> </tr> </table> <br/>
-🏆 Achievements & Certifications
-<table> <tr> <td width="50%" valign="top">
-
-🎖️ Award
-
-Marian Silver Band Award (2025–2026): academic excellence in the MCA program
-
-🔴 Red Hat
-
-Red Hat Enterprise Linux Automation with Ansible (RH294), v9.0
-Red Hat System Administration II (RH134), v10
-Introduction to Red Hat OpenShift Applications (DO101), v4.6
-</td> <td width="50%" valign="top">
-
-📜 Other
-
-Demystifying Networking
-Python Data Science, ML, AI & Power BI
-
-🎓 Education
-
-<tr>MCA, Marian College Kuttikkanam (Autonomous)</tr>
-<tr>B.Com (Computer Applications), MES College Nedumkandam</tr>
-</td> </tr> </table> <br/>
-📊 GitHub Analytics
-<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=abyjoseph739&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=38bdf8&icon_color=bf91f3&text_color=c9d1d9&border_radius=12" alt="GitHub Stats"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abyjoseph739&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&langs_count=8&border_radius=12" alt="Top Languages"/> <img src="https://streak-stats.demolab.com?user=abyjoseph739&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=38BDF8&fire=BF91F3&currStreakLabel=38BDF8&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=12" alt="GitHub Streak"/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=abyjoseph739&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Contribution Graph"/> <img src="https://github-profile-trophy.vercel.app/?username=abyjoseph739&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="Trophies"/> </div> <br/> <div align="center">
-💡 "Automate everything. Learn continuously."
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer&animation=twinkling" width="100%"/> </div>
+</div>
